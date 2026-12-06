@@ -10,6 +10,7 @@ jobs:
   lint: # The name of the first job.
     runs-on: ubuntu-latest # The operating system (a.k.a runner) on which the job will run.
     permissions: # The permissions for the job.
+      contents: read # Needed by actions/checkout to read the repository.
       issues: write
       pull-requests: write
     steps: # The steps to be executed in the job.
